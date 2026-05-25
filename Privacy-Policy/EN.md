@@ -1,8 +1,8 @@
-# Stemify Privacy Policy
+# OnStem Privacy Policy
 
 Last updated: December 16, 2025
 
-Stemify respects your privacy. This Privacy Policy explains how information is handled when you use the Stemify application.
+OnStem respects your privacy. This Privacy Policy explains how information is handled when you use the OnStem application.
 
 ---
 
@@ -10,7 +10,7 @@ Stemify respects your privacy. This Privacy Policy explains how information is h
 
 ### File Access (User-Selected)
 
-Stemify allows you to select files from the system **Files** app for processing.
+OnStem allows you to select files from the system **Files** app for processing.
 
 * All selected files are processed **entirely on your device**
 * Processing is performed using **on-device (local) models**
@@ -24,7 +24,7 @@ File access is fully controlled by the iOS permission system. You can revoke acc
 
 ### Other User Data
 
-Stemify **does not collect, store, or upload any personal data**, including but not limited to:
+OnStem **does not collect, store, or upload any personal data**, including but not limited to:
 
 * Name
 * Email address
@@ -37,12 +37,12 @@ Stemify **does not collect, store, or upload any personal data**, including but 
 
 ## 2. Network Usage
 
-Stemify is a **local-first, offline-focused application**. Network connections are used only for the following purposes:
+OnStem is a **local-first, offline-focused application**. Network connections are used only for the following purposes:
 
 1. **Subscription / membership verification**
 2. **Displaying advertisements (if applicable)**
 
-All core features of Stemify work offline. No user-generated content is transmitted over the network.
+All core features of OnStem work offline. No user-generated content is transmitted over the network.
 
 ---
 
@@ -59,7 +59,7 @@ All core features of Stemify work offline. No user-generated content is transmit
 
 If third-party services are used (such as ads or in-app purchase validation), those services may process limited data according to their own privacy policies.
 
-Stemify does **not** share your files or personal content with any third party.
+OnStem does **not** share your files or personal content with any third party.
 
 ---
 

@@ -1,8 +1,8 @@
-# Stemify Terms of Use
+# OnStem Terms of Use
 
 Last updated: December 16, 2025
 
-Welcome to Stemify. These Terms of Use (“Terms”) govern your use of the Stemify application (“App”). By downloading or using the App, you agree to these Terms.
+Welcome to OnStem. These Terms of Use (“Terms”) govern your use of the OnStem application (“App”). By downloading or using the App, you agree to these Terms.
 
 If you do not agree with any part of these Terms, please do not use the App.
 
@@ -10,7 +10,7 @@ If you do not agree with any part of these Terms, please do not use the App.
 
 ## 1. Description of the App
 
-Stemify is a local, on-device application that uses artificial intelligence models to separate music tracks into components such as vocals and accompaniment.
+OnStem is a local, on-device application that uses artificial intelligence models to separate music tracks into components such as vocals and accompaniment.
 
 All audio processing is performed **entirely on your device**. The App does not upload, store, or analyze your files on any server.
 
@@ -18,20 +18,20 @@ All audio processing is performed **entirely on your device**. The App does not 
 
 ## 2. User Content and Rights
 
-You retain **full ownership** of all audio files you select or process using Stemify.
+You retain **full ownership** of all audio files you select or process using OnStem.
 
 By using the App, you confirm that:
 
 - You have the legal right to use and process the audio files you select
 - You are responsible for ensuring your use of the App complies with applicable copyright and intellectual property laws
 
-Stemify does **not** claim ownership of your files and does **not** monitor or access your content.
+OnStem does **not** claim ownership of your files and does **not** monitor or access your content.
 
 ---
 
 ## 3. Copyright and Legal Responsibility
 
-Stemify is a **tool** for audio processing only.
+OnStem is a **tool** for audio processing only.
 
 You acknowledge and agree that:
 
@@ -39,7 +39,7 @@ You acknowledge and agree that:
 - You must comply with all applicable copyright, licensing, and usage laws in your jurisdiction
 - The developer is **not responsible** for any misuse of the App or its outputs
 
-Stemify does not provide legal advice regarding copyright or fair use.
+OnStem does not provide legal advice regarding copyright or fair use.
 
 ---
 
